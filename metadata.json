@@ -1,0 +1,8 @@
+{
+  "name": "Windows 10 Ultra Simulator",
+  "description": "A high-fidelity web-based simulation of a futuristic Windows 10 Ultra Edition, featuring functional simulated browsers like Chrome, Yandex, and Internet Explorer powered by Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
